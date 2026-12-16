@@ -26,6 +26,9 @@ Currently, I’m developing my skills in Python, machine learning, and image pro
 ### 🚀 Latest Projects
 
 <a href="https://github.com/Yaserdrd?tab=repositories"><img src="assets/latest-projects.gif" width="740" alt="Latest projects: Phishing Website Risk Analyzer; SpamGuard. Open my repositories."></a>
+**☀️ Günzi · Climathon 2026** · *Completed*
+
+I built Günzi to help farmers decide which solar panels need attention first. The app combines panel photos, energy production records, and field observations to suggest maintenance priorities.
 
 ---
 
