@@ -1,39 +1,29 @@
-## Hi, I’m Yaser 👋
+# Yaser Durdu
 
-I’m a computer engineering student interested in artificial intelligence, computer vision, and software development. I enjoy connecting what I learn in the classroom with practical projects and exploring how technology can solve everyday problems.
+Computer Engineering student at Düzce University, focused on **machine learning and computer vision**. I’m looking for internships and entry-level roles in applied AI and software development.
 
-Currently, I’m developing my skills in Python, machine learning, and image processing. This profile is a collection of my projects, experiments, and progress along the way. I’m open to exchanging ideas, learning from others, and collaborating on interesting projects.
+[Connect on LinkedIn](https://www.linkedin.com/in/yaser-durdu-770638343)
 
----
+## Selected projects
 
-### 🛠️ Tech Stack & Tools
+### [SpamGuard](https://github.com/Yaserdrd/spamguard)
 
-<p>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" alt="Python" title="Python" width="38" height="38"> &nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript" width="38" height="38"> &nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" alt="React" title="React" width="38" height="38"> &nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/vitejs/vitejs-original.svg" alt="Vite" title="Vite" width="38" height="38"> &nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/numpy/numpy-original.svg" alt="NumPy" title="NumPy" width="38" height="38"> &nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/pandas/pandas-original.svg" alt="pandas" title="pandas" width="38" height="38"> &nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/scikitlearn/scikitlearn-original.svg" alt="scikit-learn" title="scikit-learn" width="38" height="38"> &nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/matplotlib/matplotlib-original.svg" alt="Matplotlib" title="Matplotlib" width="38" height="38"> &nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/streamlit/streamlit-original.svg" alt="Streamlit" title="Streamlit" width="38" height="38"> &nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/github/github-original.svg" alt="GitHub" title="GitHub" width="38" height="38">
-</p>
+I built an English SMS classifier that shows which words influenced each prediction. You can enter a message, change a few words, and see how the classification changes.
 
----
+[Try the web app](https://resplendent-mochi-e81047.netlify.app/) · [Explore the machine learning notebook](https://github.com/Yaserdrd/spamguard/blob/main/ml/SpamGuard_ML.ipynb)
 
-### 🚀 Latest Projects
+### [Phishing Website Risk Analyzer](https://github.com/Yaserdrd/phishing-website-risk-analyzer)
 
-<a href="https://github.com/Yaserdrd?tab=repositories"><img src="assets/latest-projects.gif" width="740" alt="Latest projects: Phishing Website Risk Analyzer; SpamGuard. Open my repositories."></a>
+I built a Streamlit app that estimates phishing risk from URL text. The project documents how I moved from comparing three classifiers on precomputed website features to using a separate model that takes a URL as input.
 
----
+**Built with** Python, scikit-learn and Streamlit.
 
-### 📫 Contact Me
+## Current research
 
-Feel free to connect on LinkedIn to discuss projects, exchange ideas, or collaborate.
+For my undergraduate thesis, I’m investigating how to detect small objects in drone imagery by combining visible-light and thermal images. My research question is how much weight to give each sensor when image quality changes.
 
-[![LinkedIn](https://img.shields.io/badge/Connect_on-LinkedIn-0A66C2?style=flat)](https://www.linkedin.com/in/yaser-durdu-770638343) &nbsp; 
-<p align="center">
-<img src="https://giffiles.alphacoders.com/142/142416.gif" width="100%" alt="Killua Zoldyck with blue electricity">
-</p>
+## Tools I use
+
+- **Machine learning and data analysis** · Python, NumPy, pandas, scikit-learn, Matplotlib
+- **Web applications** · JavaScript, React, Vite, Streamlit
+- **Desktop applications and databases** · C#, Windows Forms, SQL Server
