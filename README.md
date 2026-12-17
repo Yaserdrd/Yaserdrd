@@ -25,7 +25,7 @@ Currently, I’m developing my skills in Python, machine learning, and image pro
 
 ### 🚀 Latest Projects
 
-<a href="https://github.com/Yaserdrd?tab=repositories"><img src="assets/latest-projects.gif" width="740" alt="Latest projects: Phishing Website Risk Analyzer; SpamGuard; Günzi. Open my repositories."></a>
+<a href="https://github.com/Yaserdrd?tab=repositories"><img src="assets/latest-projects.gif" width="740" alt="Latest projects: Phishing Website Risk Analyzer; SpamGuard. Open my repositories."></a>
 ---
 
 ### 📫 Contact Me
